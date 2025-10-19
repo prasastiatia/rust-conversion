@@ -1,0 +1,20 @@
+[
+  {
+    "from_unit": "kelvin",
+    "to_unit": "celsius",
+    "input": 100.0,
+    "output": -173.14999999999998
+  },
+  {
+    "from_unit": "km",
+    "to_unit": "miles",
+    "input": 5.0,
+    "output": 3.10685596118667
+  },
+  {
+    "from_unit": "celsius",
+    "to_unit": "kelvin",
+    "input": 100.0,
+    "output": 373.15
+  }
+]
